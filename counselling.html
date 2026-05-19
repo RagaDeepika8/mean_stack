@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align:center;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #f0f0f0;
+        }
+        
+        .header {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .form-container {
+            width: 80%;
+            margin: 0 auto;
+        }
+        
+        .image-container {
+            float: right;
+            margin-top: 20px;
+            margin-right: 20px;
+        }
+        
+        .image-container img {
+            width: 100px;
+            height: auto;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+       <img align="left" src="https://th.bing.com/th/id/OIP.AQ53aX7eGQlC2wtQgmbjTgHaHL?w=184&h=180&c=7&r=0&o=5&pid=1.7" alt="logo">
+
+        <h2>GAYATRI VIDYA PARISHAD COLLEGE OF ENGINEERING FOR WOMEN(A)</h2>
+        <h5>(Approved by AICTE, New Delhi and Affiliated to AU, Visakhapatnam)</h4>
+        <h4>Madhurawada, Visakhapatnam - 530 048</h3>
+    </div>
+           </div>
+    <div class="form-container">
+        <h1>STUDENT PROFILE</h1>
+        <table>
+            <tr>
+                <th>HT NO.</th>
+                <td><input type="text" id="htNo" autofocus required></td>
+                <th>BRANCH</th>
+                <td><input type="text" id="branch" required></td>
+            </tr>
+            <tr>
+                <th>NAME OF THE STUDENT (as per SSC)</th>
+                <td colspan="1"><input type="text" id="name" required></td>
+            </tr>
+            <tr>
+                <th>Date of Birth (as per SSC)</th>
+                <td><input type="date" id="dob" required></td>
+                <th>AADHAR No. (self)</th>
+                <td><input type="text" id="aadhar" required></td>
+            </tr>
+            <tr>
+                <th>Mobile No. (Self)</th>
+                <td><input type="text" id="mobile" required></td>
+                <th>e-mail ID</th>
+                <td><input type="email" id="email" required autofocus></td>
+            </tr>
+            <tr>
+                <th colspan="4">Educational Details</th>
+            </tr>
+            <tr>
+                <th>SSC/CBSE etc</th>
+                <th>GRADE</th>
+                <th>School of Study & Place</th>
+                <th></th>
+            </tr>
+            <tr>
+                <td><input type="text" id="sscGrade" required></td>
+                <td><input type="text" id="sscPercent" required></td>
+                <td colspan="2"><textarea id="sscSchool" rows="2" required></textarea></td>
+            </tr>
+            <tr>
+                <th>INTERMEDIATE/+2/DIPLOMA</th>
+                <th>GRADE</th>
+                <th>College of Study & Place</th>
+                <th></th>
+            </tr>
+            <tr>
+                <td><input type="text" id="interGrade" required></td>
+                <td><input type="text" id="interPercent" required></td>
+                <td colspan="2"><textarea id="interCollege" rows="2" required></textarea></td>
+            </tr>
+            <tr>
+                <th colspan="4">Qualifying Examination Details</th>
+            </tr>
+            <tr>
+                <th>EAMCET</th>
+                <th>HT NO</th>
+                <th>YEAR</th>
+                <th>RANK</th>
+            </tr>
+            <tr>
+                <td><input type="text" id="eamcetRank" required></td>
+                <td><input type="text" id="eamcetHtNo" required></td>
+                <td><input type="text" id="eamcetYear" required></td>
+                <td><input type="text" id="eamcetRank" required></td>
+            </tr>
+            <tr>
+                <th>JEE</th>
+                <th>HT NO</th>
+                <th>YEAR</th>
+                <th>RANK</th>
+            </tr>
+            <tr>
+                <td><input type="text" id="jeeRank" required></td>
+                <td><input type="text" id="jeeHtNo" required></td>
+                <td><input type="text" id="jeeYear" required></td>
+                <td><input type="text" id="jeeRank" required></td>
+            </tr>
+            <tr>
+                <th>ECET (Diploma)</th>
+                <th>HT NO</th>
+                <th>YEAR</th>
+                <th>RANK</th>
+            </tr>
+            <tr>
+                <td><input type="text" id="ecetRank" required></td>
+                <td><input type="text" id="ecetHtNo" required></td>
+                <td><input type="text" id="ecetYear" required></td>
+                <td><input type="text" id="ecetRank" required></td>
+            </tr>
+            <tr>
+                <th colspan="4">Admission Details</th>
+            </tr>
+            <tr>
+                <th>Category of Admission</th>
+                <th>Nationality & Religion</th>
+                <th>Caste & Category</th>
+                <th>State to which belongs to</th>
+            </tr>
+            <tr>
+                <td>
+                    <select id="admissionCategory" required>
+                        <option value="EAMCET">EAMCET</option>
+                        <option value="SPOT">SPOT</option>
+                        <option value="ECET">ECET</option>
+                    </select>
+                </td>
+                <td><input type="text" id="nationality" required></td>
+                <td>
+                    <select id="casteCategory" required>
+                        <option value="OBC">OBC</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                        <option value="General">General</option>
+                    </select>
+                </td>
+                <td><input type="text" id="state" required></td>
+            </tr>
+            <tr>
+                <th colspan="4">Availing AP Govt. Fee Reimbursement Scheme</th>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="radio" name="feeReimbursement" value="YES" required> YES</td>
+                <td colspan="2"><input type="radio" name="feeReimbursement" value="NO" required> NO</td>
+            </tr>
+            <tr>
+                <th colspan="4">Details of Parents</th>
+            </tr>
+            <tr>
+                <th colspan="2">Father's Name</th>
+                <th colspan="2">Mother's Name</th>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="text" id="fatherName" required></td>
+                <td colspan="2"><input type="text" id="motherName" required></td>
+            </tr>
+            <tr>
+                <th>Qualification</th>
+                <th>Occupation</th>
+                <th>Qualification</th>
+                <th>Occupation</th>
+            </tr>
+            <tr>
+                <td><input type="text" id="fatherQualification" required></td>
+                <td><input type="text" id="fatherOccupation" required></td>
+                <td><input type="text" id="motherQualification" required></td>
+                <td><input type="text" id="motherOccupation" required></td>
+            </tr>
+            <tr>
+                <th>Annual Income</th>
+                <th>Land Line (Off/Res)</th>
+                <th>Annual Income</th>
+                <th>Land Line (Off/Res)</th>
+            </tr>
+            <tr>
+                <td><input type="text" id="fatherIncome" required></td>
+                <td><input type="text" id="fatherLandline" required></td>
+                <td><input type="text" id="motherIncome" required></td>
+                <td><input type="text" id="motherLandline" required></td>
+            </tr>
+            <tr>
+                <th>Mobile No.</th>
+                <th>e-mail ID</th>
+                <th>Mobile No.</th>
+                <th>e-mail ID</th>
+            </tr>
+            <tr>
+                <td><input type="text" id="fatherMobile" required></td>
+                <td><input type="email" id="fatherEmail" required autofocus></td>
+                <td><input type="text" id="motherMobile" required></td>
+                <td><input type="email" id="motherEmail" required autofocus></td>
+            </tr>
+            <tr>
+                <th colspan="4">PERMANENT ADDRESS</th>
+            </tr>
+            <tr>
+                <td colspan="4"><textarea id="permanentAddress" rows="3" required></textarea></td>
+            </tr>
+            <tr>
+                <th colspan="4">CONTACT ADDRESS</th>
+            </tr>
+            <tr>
+                <td colspan="4"><textarea id="contactAddress" rows="3" required></textarea></td>
+            </tr>
+            <tr>
+                <th colspan="4">DETAILS OF HOSTEL (if any)</th>
+            </tr>
+            <tr>
+                <th>College/Govt/Outside Home</th>
+                <th>Hostel (Name)</th>
+                <th>Address</th>
+                <th></th>
+            </tr>
+            <tr>
+                <td>
+                    <select id="hostelType" required>
+                        <option value="College">College</option>
+                        <option value="Govt">Govt</option>
+                        <option value="Outside Home">Outside Home</option>
+                    </select>
+                </td>
+                <td><input type="text" id="hostelName" required></td>
+                <td><textarea id="hostelAddress" rows="3" required></textarea></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>Phone No.</th>
+                <th>Mobile No.</th>
+                <th></th>
+                <th></th>
+            </tr>
+            <tr>
+                <td><input type="text" id="hostelPhone" required></td>
+                <td><input type="text" id="hostelMobile" required></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="4">Details of LOCAL Guardian</th>
+            </tr>
+            <tr>
+                <th>Name</th>
+                <th>Address</th>
+                <th>Phone No.</th>
+                <th>Mobile No.</th>
+            </tr>
+            <tr>
+                <td><input type="text" id="guardianName" required></td>
+                <td><textarea id="guardianAddress" rows="3" required></textarea></td>
+                <td><input type="text" id="guardianPhone" required></td>
+                <td><input type="text" id="guardianMobile" required></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
